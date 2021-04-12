@@ -1,4 +1,4 @@
-
+![](https://i.imgur.com/GR1C8GY.png)
 Triangula uses a modified genetic algorithm to triangulate images. The algorithm is very similar to an asexual genetic algorithm, but has an extra step at the end where all beneficial mutations found are combined. The process is relatively simple to understand, and is broken down into a few steps below.
 
 ## Step 1: Creating a new generation
@@ -8,6 +8,8 @@ An equal number of spots are reserved at the end of the population for reasons e
 Then, the rest of the population is filled with copies of the base members. There is an equal number of copies of each base member. 
 If member _x_ is a copy of base member _y_, base member _y_ is referred to as the base of member _x_. 
 These copies are all mutated by randomly changing the coordinates of some points. The algorithm keeps track of all mutations made by adding each mutation to a data structure.
+
+![](https://i.imgur.com/dtsASQa.png)
 
 ## Step 2: Calculating fitnesses
 Next, the fitnesses of each member from the newly filled generation are calculated. The algorithm creates a Goroutine for each member that calculates the member’s fitness. 
